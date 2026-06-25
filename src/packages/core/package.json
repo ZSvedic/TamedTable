@@ -9,8 +9,7 @@
     ".": "./index.ts"
   },
   "dependencies": {
-    "csv-parse": "^6.2.1",
-    "csv-stringify": "^6.7.0",
-    "zod": "^4.4.3"
+    "@tamedtable/file-io": "workspace:*",
+    "@tamedtable/table-plan": "workspace:*"
   }
 }
