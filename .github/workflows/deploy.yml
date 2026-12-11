@@ -42,7 +42,7 @@ jobs:
       # Same cache as ci.yml (bun store + Playwright Chromium, keyed on
       # bun.lock), so a deploy reuses the browser a CI run already downloaded —
       # the fresh ~150MB download made the smoke gate slow and flaky.
-      - uses: actions/cache@v4
+      - uses: actions/cache@v6
         with:
           path: |
             ~/.bun/install/cache
