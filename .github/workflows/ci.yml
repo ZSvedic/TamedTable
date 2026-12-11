@@ -25,6 +25,9 @@ jobs:
       # so the run needs no network beyond uv itself being present.
       # Full version: setup-uv stopped publishing a floating major tag in v8.
       - uses: astral-sh/setup-uv@v10.4.2
+        # No Python deps to cache; on, it warns "No file matched … requirements".
+        with:
+          enable-cache: false
       # Cache the bun install store and the Playwright browser download — both
       # keyed on bun.lock, so a run only pays the install/download cost when
       # dependencies change. The Chromium download is the slowest CI step.
